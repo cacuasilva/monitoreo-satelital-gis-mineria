@@ -1,0 +1,26 @@
+﻿periodo,codigo_clase,clase,limite_inferior,limite_superior,pixeles,superficie_km2,porcentaje_superficie_valida
+2005-2009,1,Disminución fuerte,,-1.0,14585,13.1265,1.4681
+2005-2009,2,Disminución moderada,-1.0,-0.5,99264,89.3376,9.9916
+2005-2009,3,Cambio bajo o estabilidad relativa,-0.5,0.5,789087,710.1783,79.427
+2005-2009,4,Aumento moderado,0.5,1.0,79123,71.2107,7.9643
+2005-2009,5,Aumento fuerte,1.0,,11416,10.2744,1.1491
+2009-2013,1,Disminución fuerte,,-1.0,13878,12.4902,1.4013
+2009-2013,2,Disminución moderada,-1.0,-0.5,90981,81.8829,9.1865
+2009-2013,3,Cambio bajo o estabilidad relativa,-0.5,0.5,800052,720.0468,80.7822
+2009-2013,4,Aumento moderado,0.5,1.0,67350,60.615,6.8004
+2009-2013,5,Aumento fuerte,1.0,,18121,16.3089,1.8297
+2013-2017,1,Disminución fuerte,,-1.0,10050,9.045,1.0148
+2013-2017,2,Disminución moderada,-1.0,-0.5,35019,31.5171,3.5359
+2013-2017,3,Cambio bajo o estabilidad relativa,-0.5,0.5,918153,826.3377,92.707
+2013-2017,4,Aumento moderado,0.5,1.0,21795,19.6155,2.2007
+2013-2017,5,Aumento fuerte,1.0,,5365,4.8285,0.5417
+2017-2021,1,Disminución fuerte,,-1.0,9406,8.4654,0.9497
+2017-2021,2,Disminución moderada,-1.0,-0.5,48147,43.3323,4.8615
+2017-2021,3,Cambio bajo o estabilidad relativa,-0.5,0.5,862214,775.9926,87.0587
+2017-2021,4,Aumento moderado,0.5,1.0,55152,49.6368,5.5688
+2017-2021,5,Aumento fuerte,1.0,,15463,13.9167,1.5613
+2021-2025,1,Disminución fuerte,,-1.0,12061,10.8549,1.2178
+2021-2025,2,Disminución moderada,-1.0,-0.5,44891,40.4019,4.5327
+2021-2025,3,Cambio bajo o estabilidad relativa,-0.5,0.5,872986,785.6874,88.1464
+2021-2025,4,Aumento moderado,0.5,1.0,50898,45.8082,5.1392
+2021-2025,5,Aumento fuerte,1.0,,9546,8.5914,0.9639

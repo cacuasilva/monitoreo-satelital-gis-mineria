@@ -1,0 +1,75 @@
+# Datos geoespaciales pesados o derivados
+data/raw/
+data/interim/
+data/processed/
+exports/
+
+# Documentos de planificación y archivos de revisión local
+*.docx
+qa_esquema/
+flujo_proyecto_gis.png
+private/
+.artifact_build/
+
+# Credenciales y configuración personal
+.env
+.env.*
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+
+# Capas locales o de trabajo que no forman parte de la demostración pública
+data/local/
+qgis/local/
+
+# Archivos temporales de GIS
+*.qgz~
+*.gpkg-wal
+*.gpkg-shm
+*.aux.xml
+*.ovr
+tmp/
+symbology-style.db
+qgis/symbology-style.db
+qgis/backups/
+qgis/*.qgz
+
+# Rásteres derivados pesados: se regeneran con los scripts del proyecto
+data/results/*.tif
+data/results/*.tiff
+
+# Salidas de diagnóstico y borradores cartográficos
+outputs/mapas/diagnostico_*
+outputs/mapas/mapa_base_*
+outputs/mapas/lamina_01_*
+outputs/informe_tecnico/qa_*/
+outputs/informe_tecnico/figuras/
+outputs/analisis_territorial/preview_*.png
+outputs/analisis_territorial/*.inspect.ndjson
+outputs/analisis_territorial/*.svg
+outputs/**/*.png
+
+# Utilidades internas para documentación y control editorial
+src/reportes/actualizar_*
+src/reportes/ajustar_*
+src/reportes/crear_informe_*
+src/reportes/generar_figuras_*
+
+# Borradores reemplazados por la lámina cuadrada definitiva
+qgis/Monitoreo_Satelital_DGM.qgz
+src/qgis/07_crear_lamina_cartografica_2025.py
+src/qgis/09_componer_mapa_sin_costuras.py
+src/qgis/10_generar_lamina_final_sin_qgis.py
+src/qgis/diagnostico_columnas_landsat.py
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+*.tmp

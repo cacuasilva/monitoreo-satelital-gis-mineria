@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "name": "punto_referencia_dgm",
+  "crs": {"type": "name", "properties": {"name": "urn:ogc:def:crs:OGC:1.3:CRS84"}},
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DGM_REF",
+        "nombre": "Punto de referencia DGM",
+        "uso": "Centro de construcción del AOI; no representa un límite operacional"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-68.799722, -23.426111]
+      }
+    }
+  ]
+}

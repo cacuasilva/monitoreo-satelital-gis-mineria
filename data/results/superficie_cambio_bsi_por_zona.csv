@@ -1,0 +1,76 @@
+﻿periodo,zona,descripcion_zona,codigo_clase,clase,pixeles,superficie_km2,porcentaje_zona_valida
+2005-2009,central_0_5_km,Zona analítica central (0-5 km),1,Disminución fuerte,2548,2.2932,2.9201
+2005-2009,central_0_5_km,Zona analítica central (0-5 km),2,Disminución moderada,11015,9.9135,12.6235
+2005-2009,central_0_5_km,Zona analítica central (0-5 km),3,Cambio bajo o estabilidad relativa,66692,60.0228,76.4308
+2005-2009,central_0_5_km,Zona analítica central (0-5 km),4,Aumento moderado,5265,4.7385,6.0338
+2005-2009,central_0_5_km,Zona analítica central (0-5 km),5,Aumento fuerte,1738,1.5642,1.9918
+2005-2009,contexto_5_15_km,Contexto territorial (5-15 km),1,Disminución fuerte,7259,6.5331,1.0403
+2005-2009,contexto_5_15_km,Contexto territorial (5-15 km),2,Disminución moderada,59827,53.8443,8.5735
+2005-2009,contexto_5_15_km,Contexto territorial (5-15 km),3,Cambio bajo o estabilidad relativa,562284,506.0556,80.5785
+2005-2009,contexto_5_15_km,Contexto territorial (5-15 km),4,Aumento moderado,61172,55.0548,8.7663
+2005-2009,contexto_5_15_km,Contexto territorial (5-15 km),5,Aumento fuerte,7267,6.5403,1.0414
+2005-2009,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),1,Disminución fuerte,4778,4.3002,2.2926
+2005-2009,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),2,Disminución moderada,28422,25.5798,13.6377
+2005-2009,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),3,Cambio bajo o estabilidad relativa,160111,144.0999,76.8257
+2005-2009,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),4,Aumento moderado,12686,11.4174,6.0871
+2005-2009,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),5,Aumento fuerte,2411,2.1699,1.1569
+2009-2013,central_0_5_km,Zona analítica central (0-5 km),1,Disminución fuerte,1244,1.1196,1.4311
+2009-2013,central_0_5_km,Zona analítica central (0-5 km),2,Disminución moderada,5322,4.7898,6.1225
+2009-2013,central_0_5_km,Zona analítica central (0-5 km),3,Cambio bajo o estabilidad relativa,66736,60.0624,76.7742
+2009-2013,central_0_5_km,Zona analítica central (0-5 km),4,Aumento moderado,8474,7.6266,9.7486
+2009-2013,central_0_5_km,Zona analítica central (0-5 km),5,Aumento fuerte,5149,4.6341,5.9235
+2009-2013,contexto_5_15_km,Contexto territorial (5-15 km),1,Disminución fuerte,6287,5.6583,0.904
+2009-2013,contexto_5_15_km,Contexto territorial (5-15 km),2,Disminución moderada,64320,57.888,9.249
+2009-2013,contexto_5_15_km,Contexto territorial (5-15 km),3,Cambio bajo o estabilidad relativa,576560,518.904,82.9071
+2009-2013,contexto_5_15_km,Contexto territorial (5-15 km),4,Aumento moderado,39180,35.262,5.6339
+2009-2013,contexto_5_15_km,Contexto territorial (5-15 km),5,Aumento fuerte,9082,8.1738,1.306
+2009-2013,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),1,Disminución fuerte,6347,5.7123,3.051
+2009-2013,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),2,Disminución moderada,21339,19.2051,10.2578
+2009-2013,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),3,Cambio bajo o estabilidad relativa,156756,141.0804,75.3533
+2009-2013,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),4,Aumento moderado,19696,17.7264,9.468
+2009-2013,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),5,Aumento fuerte,3890,3.501,1.8699
+2013-2017,central_0_5_km,Zona analítica central (0-5 km),1,Disminución fuerte,3922,3.5298,4.5119
+2013-2017,central_0_5_km,Zona analítica central (0-5 km),2,Disminución moderada,7940,7.146,9.1343
+2013-2017,central_0_5_km,Zona analítica central (0-5 km),3,Cambio bajo o estabilidad relativa,69814,62.8326,80.3152
+2013-2017,central_0_5_km,Zona analítica central (0-5 km),4,Aumento moderado,2700,2.43,3.1061
+2013-2017,central_0_5_km,Zona analítica central (0-5 km),5,Aumento fuerte,2549,2.2941,2.9324
+2013-2017,contexto_5_15_km,Contexto territorial (5-15 km),1,Disminución fuerte,4666,4.1994,0.671
+2013-2017,contexto_5_15_km,Contexto territorial (5-15 km),2,Disminución moderada,20028,18.0252,2.8799
+2013-2017,contexto_5_15_km,Contexto territorial (5-15 km),3,Cambio bajo o estabilidad relativa,655979,590.3811,94.3272
+2013-2017,contexto_5_15_km,Contexto territorial (5-15 km),4,Aumento moderado,12590,11.331,1.8104
+2013-2017,contexto_5_15_km,Contexto territorial (5-15 km),5,Aumento fuerte,2166,1.9494,0.3115
+2013-2017,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),1,Disminución fuerte,1462,1.3158,0.7028
+2013-2017,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),2,Disminución moderada,7051,6.3459,3.3894
+2013-2017,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),3,Cambio bajo o estabilidad relativa,192360,173.124,92.4683
+2013-2017,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),4,Aumento moderado,6505,5.8545,3.127
+2013-2017,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),5,Aumento fuerte,650,0.585,0.3125
+2017-2021,central_0_5_km,Zona analítica central (0-5 km),1,Disminución fuerte,2004,1.8036,2.3054
+2017-2021,central_0_5_km,Zona analítica central (0-5 km),2,Disminución moderada,4186,3.7674,4.8156
+2017-2021,central_0_5_km,Zona analítica central (0-5 km),3,Cambio bajo o estabilidad relativa,61414,55.2726,70.6517
+2017-2021,central_0_5_km,Zona analítica central (0-5 km),4,Aumento moderado,11165,10.0485,12.8444
+2017-2021,central_0_5_km,Zona analítica central (0-5 km),5,Aumento fuerte,8156,7.3404,9.3828
+2017-2021,contexto_5_15_km,Contexto territorial (5-15 km),1,Disminución fuerte,4038,3.6342,0.5806
+2017-2021,contexto_5_15_km,Contexto territorial (5-15 km),2,Disminución moderada,26852,24.1668,3.8612
+2017-2021,contexto_5_15_km,Contexto territorial (5-15 km),3,Cambio bajo o estabilidad relativa,627720,564.948,90.2637
+2017-2021,contexto_5_15_km,Contexto territorial (5-15 km),4,Aumento moderado,31314,28.1826,4.5028
+2017-2021,contexto_5_15_km,Contexto territorial (5-15 km),5,Aumento fuerte,5505,4.9545,0.7916
+2017-2021,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),1,Disminución fuerte,3364,3.0276,1.6171
+2017-2021,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),2,Disminución moderada,17109,15.3981,8.2244
+2017-2021,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),3,Cambio bajo o estabilidad relativa,173080,155.772,83.2003
+2017-2021,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),4,Aumento moderado,12673,11.4057,6.092
+2017-2021,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),5,Aumento fuerte,1802,1.6218,0.8662
+2021-2025,central_0_5_km,Zona analítica central (0-5 km),1,Disminución fuerte,6152,5.5368,7.0774
+2021-2025,central_0_5_km,Zona analítica central (0-5 km),2,Disminución moderada,4337,3.9033,4.9894
+2021-2025,central_0_5_km,Zona analítica central (0-5 km),3,Cambio bajo o estabilidad relativa,56487,50.8383,64.9836
+2021-2025,central_0_5_km,Zona analítica central (0-5 km),4,Aumento moderado,13919,12.5271,16.0127
+2021-2025,central_0_5_km,Zona analítica central (0-5 km),5,Aumento fuerte,6030,5.427,6.937
+2021-2025,contexto_5_15_km,Contexto territorial (5-15 km),1,Disminución fuerte,4473,4.0257,0.6432
+2021-2025,contexto_5_15_km,Contexto territorial (5-15 km),2,Disminución moderada,29987,26.9883,4.312
+2021-2025,contexto_5_15_km,Contexto territorial (5-15 km),3,Cambio bajo o estabilidad relativa,637180,573.462,91.624
+2021-2025,contexto_5_15_km,Contexto territorial (5-15 km),4,Aumento moderado,21687,19.5183,3.1185
+2021-2025,contexto_5_15_km,Contexto territorial (5-15 km),5,Aumento fuerte,2102,1.8918,0.3023
+2021-2025,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),1,Disminución fuerte,1436,1.2924,0.6903
+2021-2025,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),2,Disminución moderada,10567,9.5103,5.0796
+2021-2025,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),3,Cambio bajo o estabilidad relativa,179319,161.3871,86.1995
+2021-2025,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),4,Aumento moderado,15292,13.7628,7.3509
+2021-2025,exterior_buffer_dentro_aoi,Exterior del buffer dentro del AOI (>15 km),5,Aumento fuerte,1414,1.2726,0.6797

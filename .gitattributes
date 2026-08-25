@@ -1,0 +1,16 @@
+* text=auto
+
+*.py text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.ipynb text eol=lf
+*.qml text eol=lf
+
+*.pdf binary
+*.jpg binary
+*.png binary
+*.xlsx binary
+*.gpkg binary
+*.svg binary

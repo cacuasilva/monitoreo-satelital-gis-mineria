@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "name": "aoi_dgm",
+  "crs": {"type": "name", "properties": {"name": "urn:ogc:def:crs:OGC:1.3:CRS84"}},
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "AOI_DGM_15KM",
+        "nombre": "Área de estudio DGM",
+        "metodo": "Envolvente rectangular de buffer geodésico de 15 km",
+        "radio_m": 15000,
+        "superficie_km2_gee": 895.056267151504
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-68.94565213645026, -23.56104206328071],
+          [-68.65336256456395, -23.56104206328071],
+          [-68.65336256456395, -23.291128010727753],
+          [-68.94565213645026, -23.291128010727753],
+          [-68.94565213645026, -23.56104206328071]
+        ]]
+      }
+    }
+  ]
+}
