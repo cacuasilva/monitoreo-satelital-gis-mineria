@@ -2,6 +2,21 @@
 
 Proyecto de portafolio orientado al seguimiento territorial de un distrito minero mediante imágenes Landsat, Google Earth Engine, Python y QGIS. El trabajo integra inventario de datos, procesamiento multitemporal, análisis espacial, administración de productos geográficos y comunicación técnica.
 
+## Dashboard interactivo
+
+El repositorio incorpora un dashboard ejecutivo desarrollado en Streamlit. La aplicación permite seleccionar intervalos homogéneos de cuatro años, comparar las clases de cambio relativo del BSI, contrastar zonas territoriales y revisar la priorización exploratoria de 2021–2025.
+
+[Abrir los gráficos en Google Colab](https://colab.research.google.com/github/cacuasilva-a11y/monitoreo-satelital-gis-mineria/blob/main/notebooks/02_dashboard_graficos_colab.ipynb)
+
+Para ejecutarlo localmente:
+
+```bash
+python -m pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+La aplicación utiliza exclusivamente los archivos resumidos incluidos en `data/results/`; no requiere descargar los GeoTIFF originales.
+
 La publicación demuestra el método y una selección de resultados. No corresponde a una entrega operacional, evaluación de impacto ambiental ni caracterización oficial de instalaciones de Codelco.
 
 ## Problema abordado
