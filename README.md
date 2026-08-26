@@ -8,7 +8,6 @@ El repositorio incorpora un dashboard ejecutivo desarrollado en Streamlit. La ap
 
 [Abrir dashboard interactivo](https://monitoreo-satelital-gis-mineria.streamlit.app/)
 
-[Abrir los gráficos en Google Colab](https://colab.research.google.com/github/cacuasilva/monitoreo-satelital-gis-mineria/blob/main/notebooks/02_dashboard_graficos_colab.ipynb)
 
 Para ejecutarlo localmente:
 
