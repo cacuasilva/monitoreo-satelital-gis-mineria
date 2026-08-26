@@ -6,7 +6,7 @@ Proyecto de portafolio orientado al seguimiento territorial de un distrito miner
 
 El repositorio incorpora un dashboard ejecutivo desarrollado en Streamlit. La aplicación permite seleccionar intervalos homogéneos de cuatro años, comparar las clases de cambio relativo del BSI, contrastar zonas territoriales y revisar la priorización exploratoria de 2021–2025.
 
-[Abrir los gráficos en Google Colab](https://colab.research.google.com/github/cacuasilva-a11y/monitoreo-satelital-gis-mineria/blob/main/notebooks/02_dashboard_graficos_colab.ipynb)
+[Abrir los gráficos en Google Colab](https://colab.research.google.com/github/cacuasilva/monitoreo-satelital-gis-mineria/blob/main/notebooks/02_dashboard_graficos_colab.ipynb)
 
 Para ejecutarlo localmente:
 
