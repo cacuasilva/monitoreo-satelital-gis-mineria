@@ -58,7 +58,7 @@ La inspección sobre un mapa base satelital confirmó que:
 
 ## 7. Implementación reproducible
 
-El procedimiento principal se conserva en `notebooks/01_definicion_AOI_inventario.ipynb`. El archivo JavaScript de `src/gee/` queda como referencia auxiliar, mientras que el flujo principal del portafolio se desarrollará en Python.
+El procedimiento principal y su cuaderno ejecutable se conservan en la versión privada. El archivo JavaScript de `src/gee/` se publica como muestra representativa de la consulta e inventario en Earth Engine.
 
 Las credenciales y los resultados de autenticación no se almacenan en el repositorio.
 

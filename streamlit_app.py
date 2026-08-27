@@ -351,7 +351,7 @@ with tab_products:
         st.markdown("**Evolución temporal del cambio relativo del BSI**")
         st.download_button(
             "Descargar lámina en PDF",
-            data=(ROOT / "outputs" / "mapas" / "lamina_03_comparacion_temporal_cambio_bsi_2005_2025.pdf").read_bytes(),
+            data=(ROOT / "outputs" / "mapas" / "evolucion_temporal_cambio_bsi_2005_2025.pdf").read_bytes(),
             file_name="lamina_evolucion_temporal_BSI_2005_2025.pdf",
             mime="application/pdf",
             width="stretch",
@@ -361,7 +361,7 @@ with tab_products:
         st.markdown("**Contexto territorial y sectores priorizados**")
         st.download_button(
             "Descargar lámina en PDF",
-            data=(ROOT / "outputs" / "maps" / "07_contexto_territorial_BSI_2021_2025.pdf").read_bytes(),
+            data=(ROOT / "outputs" / "maps" / "contexto_territorial_bsi_2021_2025.pdf").read_bytes(),
             file_name="contexto_territorial_BSI_2021_2025.pdf",
             mime="application/pdf",
             width="stretch",
@@ -371,7 +371,7 @@ with tab_products:
         st.markdown("**Síntesis cuantitativa territorial**")
         st.download_button(
             "Descargar lámina en PDF",
-            data=(ROOT / "outputs" / "maps" / "08_sintesis_cuantitativa_territorial_BSI_2021_2025.pdf").read_bytes(),
+            data=(ROOT / "outputs" / "maps" / "sintesis_cuantitativa_territorial_bsi_2021_2025.pdf").read_bytes(),
             file_name="sintesis_cuantitativa_territorial_BSI_2021_2025.pdf",
             mime="application/pdf",
             width="stretch",

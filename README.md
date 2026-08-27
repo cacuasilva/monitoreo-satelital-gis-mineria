@@ -8,15 +8,16 @@ El repositorio incorpora un dashboard ejecutivo desarrollado en Streamlit. La ap
 
 [Abrir dashboard interactivo](https://monitoreo-satelital-gis-mineria.streamlit.app/)
 
+[Abrir los gráficos en Google Colab](https://colab.research.google.com/github/cacuasilva/monitoreo-satelital-gis-mineria/blob/main/notebooks/02_dashboard_graficos_colab.ipynb)
 
-Para ejecutarlo localmente:
+Para revisar la muestra interactiva localmente:
 
 ```bash
 python -m pip install -r requirements.txt
 streamlit run streamlit_app.py
 ```
 
-La aplicación utiliza exclusivamente los archivos resumidos incluidos en `data/results/`; no requiere descargar los GeoTIFF originales.
+El dashboard presenta indicadores territoriales consolidados obtenidos mediante el flujo de análisis geoespacial del proyecto. Para facilitar su consulta, la aplicación utiliza tablas optimizadas y no requiere descargar los archivos ráster de trabajo.
 
 La publicación demuestra el método y una selección de resultados. No corresponde a una entrega operacional, evaluación de impacto ambiental ni caracterización oficial de instalaciones de Codelco.
 
@@ -61,15 +62,15 @@ La clasificación ordena sectores para revisión documental, contraste con carto
 
 ### Evolución temporal del cambio relativo del BSI
 
-[![Evolución temporal del BSI](docs/assets/evolucion_temporal_bsi.jpg)](outputs/mapas/lamina_03_comparacion_temporal_cambio_bsi_2005_2025.pdf)
+[![Evolución temporal del BSI](docs/assets/evolucion_temporal_bsi.jpg)](outputs/mapas/evolucion_temporal_cambio_bsi_2005_2025.pdf)
 
 ### Contexto territorial oficial
 
-[![Contexto territorial y sectores BSI](docs/assets/contexto_territorial.jpg)](outputs/maps/07_contexto_territorial_BSI_2021_2025.pdf)
+[![Contexto territorial y sectores BSI](docs/assets/contexto_territorial.jpg)](outputs/maps/contexto_territorial_bsi_2021_2025.pdf)
 
 ### Síntesis cuantitativa
 
-[![Síntesis cuantitativa territorial](docs/assets/sintesis_cuantitativa.jpg)](outputs/maps/08_sintesis_cuantitativa_territorial_BSI_2021_2025.pdf)
+[![Síntesis cuantitativa territorial](docs/assets/sintesis_cuantitativa.jpg)](outputs/maps/sintesis_cuantitativa_territorial_bsi_2021_2025.pdf)
 
 El [informe técnico](outputs/informe_tecnico/Informe_tecnico_monitoreo_satelital_DGM.pdf) reúne la metodología, los resultados, sus aplicaciones para la gestión minera y las limitaciones del estudio.
 
@@ -81,51 +82,45 @@ El [informe técnico](outputs/informe_tecnico/Informe_tecnico_monitoreo_satelita
 - Landsat Collection 2 Level 2 como fuente de reflectancia de superficie.
 - Datos oficiales de la Dirección de Vialidad del MOP y de la DGA.
 
-## Reproducción del flujo
+## Alcance de la muestra técnica
 
-### 1. Preparar Earth Engine
+Este repositorio permite revisar la metodología, componentes seleccionados del código y los productos obtenidos. Ha sido preparado como demostración profesional y no como una implementación institucional o un sistema destinado a operación productiva. La organización pública responde a una selección editorial de componentes representativos y no a una secuencia de producción incompleta.
 
-1. Registrar un proyecto propio de Google Cloud habilitado para Earth Engine.
-2. Abrir `notebooks/01_definicion_AOI_inventario.ipynb` en Colab.
-3. Sustituir `TU_PROYECTO_GCP` por el identificador del proyecto personal.
-4. Ejecutar el cuaderno en orden para autenticar, definir el AOI e inventariar las escenas.
+La muestra pública conserva:
 
-### 2. Preparar Python
+- una consulta representativa de inventario en Google Earth Engine;
+- un ejemplo del cálculo de estadísticas con Python y QGIS;
+- el dashboard elaborado a partir de tablas resumidas;
+- documentación metodológica, mapas e informe técnico.
 
-```bash
-python -m venv .venv
-python -m pip install -r requirements.txt
-```
+Se mantienen fuera de la publicación:
 
-Los módulos GDAL y PyQGIS deben obtenerse mediante la instalación de QGIS; no se recomienda instalarlos desde `pip` para este flujo.
+- el procesamiento satelital integral;
+- los parámetros y controles internos de producción;
+- los rásteres originales, intermedios y derivados;
+- el proyecto QGIS y la configuración operacional;
+- la generación completa de sectores, métricas, láminas e informes;
+- los archivos espaciales detallados y productos tabulares de trabajo.
 
-### 3. Incorporar los rásteres
-
-Los GeoTIFF originales y derivados no forman parte de la muestra pública debido a su tamaño. Las exportaciones de Earth Engine deben guardarse bajo `data/processed/` respetando los nombres utilizados por los scripts de `src/qgis/`.
-
-### 4. Ejecutar el análisis GIS
-
-Los scripts de `src/qgis/` se ejecutan con el entorno Python de QGIS. Los módulos de `src/gis/` realizan la integración territorial, validación de capas oficiales y elaboración de láminas. Todas las rutas se resuelven a partir de la ubicación del repositorio.
-
-El archivo de proyecto QGIS no se distribuye porque depende de rásteres pesados excluidos de la publicación. Los estilos, scripts, GeoPackage derivado, productos cartográficos y métricas resumidas permiten revisar el trabajo realizado.
+La versión completa se conserva de forma privada como parte del trabajo profesional de la autora.
 
 ## Estructura del repositorio
 
 ```text
 data/
-  aoi/                  Área analítica y punto de referencia
-  inventory/            Inventario y procedencia de las fuentes
-  results/              Métricas resumidas y sectores derivados
+  aoi/                  Geometrías simplificadas de referencia
+  inventory/            Inventario y procedencia de fuentes
+  results/              Tablas resumidas para la demostración visual
 docs/                   Decisiones técnicas y previsualizaciones
-notebooks/              Flujo inicial en Python y Earth Engine
+notebooks/              Visualización demostrativa en Colab
 outputs/                Informe, resumen tabular y láminas finales
 qgis/styles/            Estilos cartográficos reutilizables
 src/
-  gee/                  Consulta inicial en Earth Engine
-  gis/                  Integración y análisis territorial
-  qgis/                 Procesamiento y composición cartográfica
-  reportes/             Figuras y productos de comunicación
-  utilidades/           Preparación de recursos para publicación
+  gee/                  Muestra de consulta en Earth Engine
+  gis/                  Descripción de componentes privados
+  qgis/                 Muestra de análisis estadístico
+  reportes/             Descripción de componentes privados
+  utilidades/           Descripción de componentes editoriales privados
 ```
 
 ## Fuentes principales
@@ -140,4 +135,4 @@ src/
 
 ## Alcance de publicación y derechos
 
-El repositorio excluye documentos privados de aprendizaje, lecturas descargadas, credenciales, archivos temporales, datos originales pesados y productos internos de control de calidad. Las condiciones de revisión y reutilización se indican en [NOTICE.md](NOTICE.md). No se proporciona una licencia de explotación comercial.
+Esta versión de portafolio reúne componentes seleccionados de la metodología, el código y los productos finales. El entorno completo de producción, los datos de trabajo y los módulos internos de automatización se conservan en la versión privada del proyecto. Las condiciones de revisión y reutilización se indican en [NOTICE.md](NOTICE.md). No se proporciona una licencia de explotación comercial.
