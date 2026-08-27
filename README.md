@@ -116,7 +116,7 @@ notebooks/              Visualización demostrativa en Colab
 outputs/                Informe, resumen tabular y láminas finales
 qgis/styles/            Estilos cartográficos reutilizables
 src/
-  gee/                  Muestra de consulta en Earth Engine
+  gee/                  Muestra en Python para Earth Engine
   gis/                  Descripción de componentes privados
   qgis/                 Muestra de análisis estadístico
   reportes/             Descripción de componentes privados

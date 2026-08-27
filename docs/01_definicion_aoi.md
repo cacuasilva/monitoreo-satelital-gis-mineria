@@ -58,7 +58,7 @@ La inspección sobre un mapa base satelital confirmó que:
 
 ## 7. Implementación reproducible
 
-El procedimiento principal y su cuaderno ejecutable se conservan en la versión privada. El archivo JavaScript de `src/gee/` se publica como muestra representativa de la consulta e inventario en Earth Engine.
+El procedimiento principal y su cuaderno ejecutable se conservan en la versión privada. El archivo Python de `src/gee/` se publica como muestra representativa de la consulta e inventario mediante la API de Python de Earth Engine.
 
 Las credenciales y los resultados de autenticación no se almacenan en el repositorio.
 
