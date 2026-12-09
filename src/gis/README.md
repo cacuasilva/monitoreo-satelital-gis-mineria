@@ -1,3 +1,3 @@
 # Integración territorial
 
-La versión privada del proyecto contiene los módulos de integración, validación y análisis de capas territoriales. La muestra pública conserva los resultados seleccionados y la descripción metodológica, pero no distribuye la implementación completa.
+<p align="justify">Se documentó la integración de capas territoriales utilizada en el análisis. La publicación conserva los resultados y una descripción del procedimiento; los módulos completos de trabajo se mantienen en el archivo privado del proyecto.</p>
