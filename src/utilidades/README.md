@@ -1,3 +1,3 @@
 # Recursos editoriales
 
-Las utilidades internas empleadas para preparar previsualizaciones y otros recursos de publicación se conservan en la versión privada. Las imágenes optimizadas resultantes están disponibles en `docs/assets/`.
+<p align="justify">Se prepararon previsualizaciones y otros recursos gráficos para presentar los resultados. Las imágenes optimizadas se encuentran en <code>docs/assets/</code>; las utilidades de trabajo se conservan en el archivo privado del proyecto.</p>
