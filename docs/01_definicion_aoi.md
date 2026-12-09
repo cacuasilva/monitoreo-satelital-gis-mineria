@@ -2,7 +2,7 @@
 
 ## 1. Propósito
 
-Delimitar un espacio de trabajo suficientemente amplio para observar la División Gabriela Mistral, sus principales componentes superficiales y el contexto inmediato de relieve y drenaje.
+<p align="justify">Delimitar un espacio de trabajo suficientemente amplio para observar la División Gabriela Mistral, sus principales componentes superficiales y el contexto inmediato de relieve y drenaje.</p>
 
 ## 2. Referencia espacial
 
@@ -12,11 +12,11 @@ Delimitar un espacio de trabajo suficientemente amplio para observar la Divisió
 - **Sistema geográfico:** WGS 84, EPSG:4326.
 - **Sistema proyectado previsto para mediciones:** WGS 84 / UTM zona 19S, EPSG:32719.
 
-La coordenada proviene de un Procedimiento General de Emergencias de la División Gabriela Mistral. Se utiliza como referencia reproducible de localización, no como centro geométrico oficial ni como límite legal.
+<p align="justify">La coordenada proviene de un Procedimiento General de Emergencias de la División Gabriela Mistral. Se utiliza como referencia reproducible de localización, no como centro geométrico oficial ni como límite legal.</p>
 
 ## 3. Geometría inicial
 
-Se crea un punto en la coordenada de referencia, se aplica un **buffer de 15.000 m** y luego se obtiene su envolvente rectangular. El resultado es un AOI aproximado de 30 × 30 km.
+<p align="justify">Se crea un punto en la coordenada de referencia, se aplica un <strong>buffer de 15.000 m</strong> y luego se obtiene su envolvente rectangular. El resultado es un AOI aproximado de 30 × 30 km.</p>
 
 ### Razones para usar 15 km
 
@@ -32,7 +32,7 @@ Se crea un punto en la coordenada de referencia, se aplica un **buffer de 15.000
 - No es una concesión ni un área de influencia oficial.
 - No demuestra por sí mismo impacto, riesgo o responsabilidad ambiental.
 
-## 5. Criterios para aprobar el AOI definitivo
+## 5. Criterios de revisión del área analítica
 
 - Contiene todos los componentes superficiales visibles relevantes.
 - Incluye espacio no intervenido para comparación.
@@ -42,11 +42,11 @@ Se crea un punto en la coordenada de referencia, se aplica un **buffer de 15.000
 
 ## 6. Validación realizada en Python y Earth Engine
 
-La geometría se construyó desde Google Colab mediante la API de Python de Earth Engine. Para reproducir el flujo, cada usuario debe registrar su propio proyecto de Google Cloud y sustituir `TU_PROYECTO_GCP` en el cuaderno.
+<p align="justify">La geometría se construyó desde Google Colab mediante la API de Python de Earth Engine. Para reproducir el flujo, cada usuario debe registrar su propio proyecto de Google Cloud y sustituir <code>TU_PROYECTO_GCP</code> en el cuaderno.</p>
 
-El cálculo efectuado por Earth Engine entregó una superficie aproximada de **895,06 km²** para la envolvente rectangular. El valor es coherente con el tamaño esperado de aproximadamente 30 × 30 km; la diferencia se explica por la geometría geodésica del buffer y su envolvente.
+<p align="justify">El cálculo efectuado por Earth Engine entregó una superficie aproximada de <strong>895,06 km²</strong> para la envolvente rectangular. El valor es coherente con el tamaño esperado de aproximadamente 30 × 30 km; la diferencia se explica por la geometría geodésica del buffer y su envolvente.</p>
 
-La inspección sobre un mapa base satelital confirmó que:
+<p align="justify">La inspección sobre un mapa base satelital confirmó que:</p>
 
 1. la coordenada de referencia coincide con la ubicación visible de DGM;
 2. la faena queda aproximadamente centrada y completamente contenida;
@@ -54,18 +54,18 @@ La inspección sobre un mapa base satelital confirmó que:
 4. la extensión no incorpora innecesariamente todo el Salar de Atacama; y
 5. el rectángulo es adecuado para iniciar el inventario de imágenes.
 
-**Decisión:** aprobar el AOI de 15 km como **AOI analítico preliminar**. Podrá refinarse posteriormente si la interpretación multitemporal exige una geometría más ajustada.
+<p align="justify"><strong>Decisión:</strong> se adoptó el AOI de 15 km como área analítica para la serie multitemporal documentada en este proyecto.</p>
 
 ## 7. Implementación reproducible
 
-El procedimiento principal y su cuaderno ejecutable se conservan en la versión privada. El archivo Python de `src/gee/` se publica como muestra representativa de la consulta e inventario mediante la API de Python de Earth Engine.
+<p align="justify">El procedimiento principal y su cuaderno ejecutable se conservan en la versión privada. El archivo Python de <code>src/gee/</code> se publica como muestra representativa de la consulta e inventario mediante la API de Python de Earth Engine.</p>
 
-Las credenciales y los resultados de autenticación no se almacenan en el repositorio.
+<p align="justify">Las credenciales y los resultados de autenticación no se almacenan en el repositorio.</p>
 
-## 8. Continuidad del análisis
+## 8. Aplicación a la serie multitemporal
 
-El AOI aprobado se aplicó a una serie Landsat de 2005, 2009, 2013, 2017, 2021 y 2025. Las fechas forman cinco intervalos uniformes de cuatro años. Dentro del mismo rectángulo se definieron tres zonas analíticas por distancia al punto de referencia: 0-5 km, 5-15 km y el sector exterior al buffer circular que permanece dentro del AOI. Estas zonas apoyan comparaciones territoriales y no representan límites oficiales.
+<p align="justify">El AOI aprobado se aplicó a una serie Landsat de 2005, 2009, 2013, 2017, 2021 y 2025. Las fechas forman cinco intervalos uniformes de cuatro años. Dentro del mismo rectángulo se definieron tres zonas analíticas por distancia al punto de referencia: 0-5 km, 5-15 km y el sector exterior al buffer circular que permanece dentro del AOI. Estas zonas apoyan comparaciones territoriales y no representan límites oficiales.</p>
 
 ## Fuente de ubicación
 
-Codelco, *Procedimiento General de Emergencias Divisional*, División Gabriela Mistral, versión 2020. Coordenadas publicadas: 23°25′34″ S, 68°47′59″ O.
+<p align="justify">Codelco, *Procedimiento General de Emergencias Divisional*, División Gabriela Mistral, versión 2020. Coordenadas publicadas: 23°25′34″ S, 68°47′59″ O.</p>
